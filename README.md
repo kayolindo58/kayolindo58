@@ -1,5 +1,4 @@
 <div align="center">
-<img width="776" height="548" alt="image" src="https://github.com/user-attachments/assets/d3c493fc-48c0-443d-8e2b-cb5cac680dc8" />
 
 # kayo julian
 
