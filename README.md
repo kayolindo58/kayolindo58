@@ -6,7 +6,7 @@
 
 Construindo soluções, aprendendo continuamente e transformando ideias em código.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio- visite-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kayolindo58.github.io/site-de-kayo/)
+[![Acessar portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-ACESSAR-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kayolindo58.github.io/site-de-kayo/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kayo-alves-mendes-690134424/)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:euoi3276@gmail.com)
 
